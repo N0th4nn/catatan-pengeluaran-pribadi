@@ -1,0 +1,13 @@
+{
+  "users": {
+    "admin": {
+      "password": "admin123"
+    }
+  },
+  "transfers": {
+    "admin": {
+      "aktif": [],
+      "arsip": []
+    }
+  }
+}
